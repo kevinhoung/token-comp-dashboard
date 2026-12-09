@@ -1,0 +1,2088 @@
+{
+ "meta": {
+  "label": "Fictional sample data",
+  "built_as_of": "2026-11-16",
+  "valid_through": "2027-04-30",
+  "fx": {
+   "date": "2025-12-31",
+   "source": "ECB reference rates via Frankfurter",
+   "usdTo": {
+    "USD": 1,
+    "EUR": 0.85106,
+    "GBP": 0.74264,
+    "CAD": 1.3692
+   }
+  },
+  "token_price": {
+   "date": "2026-11-16",
+   "price_usd": 64816.79,
+   "source": "Bitcoin (BTC-USD) daily close, Coinbase Exchange public candles, UTC day; fetched 2026-12-09"
+  },
+  "price_history": {
+   "source": "Bitcoin (BTC-USD) daily close, Coinbase Exchange public candles, UTC day; fetched 2026-12-09",
+   "first": "2019-06-27",
+   "last": "2026-11-16"
+  },
+  "generated_by": "scripts/build-snapshot.ts"
+ },
+ "employees": [
+  {
+   "employee_id": "e_maya",
+   "display_name": "Maya Vale",
+   "initials": "MV",
+   "job_title": "Staff Engineer",
+   "level": "L5",
+   "location": "Austin, US",
+   "pay_currency": "USD",
+   "scenario": "uplevel",
+   "hire_date": "2022-10-01",
+   "manager_id": "e_theo",
+   "manager_name": null,
+   "work_email": "maya.vale@example.com",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "display_name": "Theo Park",
+   "initials": "TP",
+   "job_title": "Engineering Manager",
+   "level": "L6",
+   "location": "Berlin, Germany",
+   "pay_currency": "EUR",
+   "scenario": "downlevel_uplevel",
+   "hire_date": "2021-06-01",
+   "manager_id": null,
+   "manager_name": "Dana Cole",
+   "work_email": "theo.park@example.com",
+   "is_sample": true
+  }
+ ],
+ "salary": [
+  {
+   "employee_id": "e_maya",
+   "effective_date": "2022-10-01",
+   "event": "hire",
+   "job_title": "Senior Engineer",
+   "level": "L4",
+   "annual_salary": 156000,
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_maya",
+   "effective_date": "2023-11-01",
+   "event": "merit",
+   "job_title": "Senior Engineer",
+   "level": "L4",
+   "annual_salary": 164000,
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_maya",
+   "effective_date": "2024-11-01",
+   "event": "merit",
+   "job_title": "Senior Engineer",
+   "level": "L4",
+   "annual_salary": 172000,
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_maya",
+   "effective_date": "2025-11-01",
+   "event": "merit",
+   "job_title": "Senior Engineer",
+   "level": "L4",
+   "annual_salary": 180000,
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_maya",
+   "effective_date": "2026-05-01",
+   "event": "promotion",
+   "job_title": "Staff Engineer",
+   "level": "L5",
+   "annual_salary": 200000,
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "effective_date": "2021-06-01",
+   "event": "hire",
+   "job_title": "Engineering Manager",
+   "level": "L6",
+   "annual_salary": 205000,
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "effective_date": "2022-05-01",
+   "event": "downlevel",
+   "job_title": "Engineering Team Lead",
+   "level": "L5",
+   "annual_salary": 171000,
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "effective_date": "2023-05-01",
+   "event": "merit",
+   "job_title": "Engineering Team Lead",
+   "level": "L5",
+   "annual_salary": 177000,
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "effective_date": "2024-05-01",
+   "event": "merit",
+   "job_title": "Engineering Team Lead",
+   "level": "L5",
+   "annual_salary": 183000,
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "effective_date": "2025-05-01",
+   "event": "merit",
+   "job_title": "Engineering Team Lead",
+   "level": "L5",
+   "annual_salary": 190000,
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "effective_date": "2026-05-01",
+   "event": "merit",
+   "job_title": "Engineering Team Lead",
+   "level": "L5",
+   "annual_salary": 196000,
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "effective_date": "2026-11-01",
+   "event": "promotion",
+   "job_title": "Engineering Manager",
+   "level": "L6",
+   "annual_salary": 230000,
+   "is_sample": true
+  }
+ ],
+ "grants": [
+  {
+   "grant_id": "e_maya_g1",
+   "employee_id": "e_maya",
+   "grant_type": "new_hire",
+   "grant_date": "2022-10-01",
+   "cycle": null,
+   "level": "L4",
+   "rating": null,
+   "guideline_date": "2021-05-01",
+   "value_usd": 60263.64,
+   "grant_price_usd": 19315.27,
+   "units": 3.12,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g2",
+   "employee_id": "e_maya",
+   "grant_type": "bonus",
+   "grant_date": "2023-05-01",
+   "cycle": "2023-May",
+   "level": "L4",
+   "rating": "ME",
+   "guideline_date": "2021-05-01",
+   "value_usd": 2611.19,
+   "grant_price_usd": 28077.27,
+   "units": 0.093,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g3",
+   "employee_id": "e_maya",
+   "grant_type": "bonus",
+   "grant_date": "2023-11-01",
+   "cycle": "2023-Nov",
+   "level": "L4",
+   "rating": "ME",
+   "guideline_date": "2021-05-01",
+   "value_usd": 3295.93,
+   "grant_price_usd": 35440.1,
+   "units": 0.093,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g4",
+   "employee_id": "e_maya",
+   "grant_type": "refresh",
+   "grant_date": "2023-11-01",
+   "cycle": "2023-Nov",
+   "level": "L4",
+   "rating": null,
+   "guideline_date": "2021-05-01",
+   "value_usd": 21972.86,
+   "grant_price_usd": 35440.1,
+   "units": 0.62,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g5",
+   "employee_id": "e_maya",
+   "grant_type": "bonus",
+   "grant_date": "2024-05-01",
+   "cycle": "2024-May",
+   "level": "L4",
+   "rating": "ME",
+   "guideline_date": "2021-05-01",
+   "value_usd": 5418.7,
+   "grant_price_usd": 58265.59,
+   "units": 0.093,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g6",
+   "employee_id": "e_maya",
+   "grant_type": "bonus",
+   "grant_date": "2024-11-01",
+   "cycle": "2024-Nov",
+   "level": "L4",
+   "rating": "ME",
+   "guideline_date": "2024-11-01",
+   "value_usd": 3959.64,
+   "grant_price_usd": 69467.29,
+   "units": 0.057,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g7",
+   "employee_id": "e_maya",
+   "grant_type": "refresh",
+   "grant_date": "2024-11-01",
+   "cycle": "2024-Nov",
+   "level": "L4",
+   "rating": null,
+   "guideline_date": "2024-11-01",
+   "value_usd": 99685.56,
+   "grant_price_usd": 69467.29,
+   "units": 1.435,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g8",
+   "employee_id": "e_maya",
+   "grant_type": "bonus",
+   "grant_date": "2025-05-01",
+   "cycle": "2025-May",
+   "level": "L4",
+   "rating": "ME",
+   "guideline_date": "2024-11-01",
+   "value_usd": 5501.92,
+   "grant_price_usd": 96524.98,
+   "units": 0.057,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g9",
+   "employee_id": "e_maya",
+   "grant_type": "bonus",
+   "grant_date": "2025-11-01",
+   "cycle": "2025-Nov",
+   "level": "L4",
+   "rating": "EE",
+   "guideline_date": "2025-11-01",
+   "value_usd": 4534.15,
+   "grant_price_usd": 110052.25,
+   "units": 0.0412,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g10",
+   "employee_id": "e_maya",
+   "grant_type": "refresh",
+   "grant_date": "2025-11-01",
+   "cycle": "2025-Nov",
+   "level": "L4",
+   "rating": null,
+   "guideline_date": "2025-11-01",
+   "value_usd": 207448.49,
+   "grant_price_usd": 110052.25,
+   "units": 1.885,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g11",
+   "employee_id": "e_maya",
+   "grant_type": "bonus",
+   "grant_date": "2026-05-01",
+   "cycle": "2026-May",
+   "level": "L5",
+   "rating": "EE",
+   "guideline_date": "2025-11-01",
+   "value_usd": 5280.78,
+   "grant_price_usd": 78233.76,
+   "units": 0.0675,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g12",
+   "employee_id": "e_maya",
+   "grant_type": "promotion",
+   "grant_date": "2026-05-01",
+   "cycle": "2026-May",
+   "level": "L5",
+   "rating": null,
+   "guideline_date": "2025-11-01",
+   "value_usd": 371610.36,
+   "grant_price_usd": 78233.76,
+   "units": 4.75,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g13",
+   "employee_id": "e_maya",
+   "grant_type": "bonus",
+   "grant_date": "2026-11-01",
+   "cycle": "2026-Nov",
+   "level": "L5",
+   "rating": "ME",
+   "guideline_date": "2025-11-01",
+   "value_usd": 4224.45,
+   "grant_price_usd": 78230.55,
+   "units": 0.054,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g1",
+   "employee_id": "e_theo",
+   "grant_type": "new_hire",
+   "grant_date": "2021-06-01",
+   "cycle": null,
+   "level": "L6",
+   "rating": null,
+   "guideline_date": "2021-05-01",
+   "value_usd": 266699.95,
+   "grant_price_usd": 36685,
+   "units": 7.27,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g2",
+   "employee_id": "e_theo",
+   "grant_type": "bonus",
+   "grant_date": "2022-11-01",
+   "cycle": "2022-Nov",
+   "level": "L5",
+   "rating": "MME",
+   "guideline_date": "2021-05-01",
+   "value_usd": 1597.41,
+   "grant_price_usd": 20479.63,
+   "units": 0.078,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g3",
+   "employee_id": "e_theo",
+   "grant_type": "refresh",
+   "grant_date": "2022-11-01",
+   "cycle": "2022-Nov",
+   "level": "L5",
+   "rating": null,
+   "guideline_date": "2021-05-01",
+   "value_usd": 21298.82,
+   "grant_price_usd": 20479.63,
+   "units": 1.04,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g4",
+   "employee_id": "e_theo",
+   "grant_type": "bonus",
+   "grant_date": "2023-05-01",
+   "cycle": "2023-May",
+   "level": "L5",
+   "rating": "MME",
+   "guideline_date": "2021-05-01",
+   "value_usd": 2190.03,
+   "grant_price_usd": 28077.27,
+   "units": 0.078,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g5",
+   "employee_id": "e_theo",
+   "grant_type": "bonus",
+   "grant_date": "2023-11-01",
+   "cycle": "2023-Nov",
+   "level": "L5",
+   "rating": "ME",
+   "guideline_date": "2021-05-01",
+   "value_usd": 5528.66,
+   "grant_price_usd": 35440.1,
+   "units": 0.156,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g6",
+   "employee_id": "e_theo",
+   "grant_type": "refresh",
+   "grant_date": "2023-11-01",
+   "cycle": "2023-Nov",
+   "level": "L5",
+   "rating": null,
+   "guideline_date": "2021-05-01",
+   "value_usd": 92782.18,
+   "grant_price_usd": 35440.1,
+   "units": 2.618,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g7",
+   "employee_id": "e_theo",
+   "grant_type": "bonus",
+   "grant_date": "2024-05-01",
+   "cycle": "2024-May",
+   "level": "L5",
+   "rating": "ME",
+   "guideline_date": "2021-05-01",
+   "value_usd": 9089.43,
+   "grant_price_usd": 58265.59,
+   "units": 0.156,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g8",
+   "employee_id": "e_theo",
+   "grant_type": "bonus",
+   "grant_date": "2024-11-01",
+   "cycle": "2024-Nov",
+   "level": "L5",
+   "rating": "ME",
+   "guideline_date": "2024-11-01",
+   "value_usd": 6668.86,
+   "grant_price_usd": 69467.29,
+   "units": 0.096,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g9",
+   "employee_id": "e_theo",
+   "grant_type": "refresh",
+   "grant_date": "2024-11-01",
+   "cycle": "2024-Nov",
+   "level": "L5",
+   "rating": null,
+   "guideline_date": "2024-11-01",
+   "value_usd": 256542.7,
+   "grant_price_usd": 69467.29,
+   "units": 3.693,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g10",
+   "employee_id": "e_theo",
+   "grant_type": "bonus",
+   "grant_date": "2025-05-01",
+   "cycle": "2025-May",
+   "level": "L5",
+   "rating": "EE",
+   "guideline_date": "2024-11-01",
+   "value_usd": 11583,
+   "grant_price_usd": 96524.98,
+   "units": 0.12,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g11",
+   "employee_id": "e_theo",
+   "grant_type": "bonus",
+   "grant_date": "2025-11-01",
+   "cycle": "2025-Nov",
+   "level": "L5",
+   "rating": "EE",
+   "guideline_date": "2025-11-01",
+   "value_usd": 7428.53,
+   "grant_price_usd": 110052.25,
+   "units": 0.0675,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g12",
+   "employee_id": "e_theo",
+   "grant_type": "refresh",
+   "grant_date": "2025-11-01",
+   "cycle": "2025-Nov",
+   "level": "L5",
+   "rating": null,
+   "guideline_date": "2025-11-01",
+   "value_usd": 518125.99,
+   "grant_price_usd": 110052.25,
+   "units": 4.708,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g13",
+   "employee_id": "e_theo",
+   "grant_type": "bonus",
+   "grant_date": "2026-05-01",
+   "cycle": "2026-May",
+   "level": "L5",
+   "rating": "EE",
+   "guideline_date": "2025-11-01",
+   "value_usd": 5280.78,
+   "grant_price_usd": 78233.76,
+   "units": 0.0675,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g14",
+   "employee_id": "e_theo",
+   "grant_type": "bonus",
+   "grant_date": "2026-11-01",
+   "cycle": "2026-Nov",
+   "level": "L6",
+   "rating": "EE",
+   "guideline_date": "2025-11-01",
+   "value_usd": 7330.2,
+   "grant_price_usd": 78230.55,
+   "units": 0.0937,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g15",
+   "employee_id": "e_theo",
+   "grant_type": "promotion",
+   "grant_date": "2026-11-01",
+   "cycle": "2026-Nov",
+   "level": "L6",
+   "rating": null,
+   "guideline_date": "2025-11-01",
+   "value_usd": 765877.08,
+   "grant_price_usd": 78230.55,
+   "units": 9.79,
+   "is_sample": true
+  }
+ ],
+ "vesting": [
+  {
+   "grant_id": "e_maya_g1",
+   "employee_id": "e_maya",
+   "vest_date": "2023-10-01",
+   "distribution_date": "2023-12-31",
+   "units": 0.936,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g1",
+   "employee_id": "e_maya",
+   "vest_date": "2024-10-01",
+   "distribution_date": "2024-12-31",
+   "units": 1.248,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g1",
+   "employee_id": "e_maya",
+   "vest_date": "2025-10-01",
+   "distribution_date": "2025-12-31",
+   "units": 0.624,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g1",
+   "employee_id": "e_maya",
+   "vest_date": "2026-10-01",
+   "distribution_date": "2026-12-31",
+   "units": 0.312,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g2",
+   "employee_id": "e_maya",
+   "vest_date": "2023-11-01",
+   "distribution_date": "2023-12-31",
+   "units": 0.093,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g3",
+   "employee_id": "e_maya",
+   "vest_date": "2024-05-01",
+   "distribution_date": "2024-06-30",
+   "units": 0.093,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g4",
+   "employee_id": "e_maya",
+   "vest_date": "2024-11-01",
+   "distribution_date": "2024-12-31",
+   "units": 0.62,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g5",
+   "employee_id": "e_maya",
+   "vest_date": "2024-11-01",
+   "distribution_date": "2024-12-31",
+   "units": 0.093,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g6",
+   "employee_id": "e_maya",
+   "vest_date": "2025-05-01",
+   "distribution_date": "2025-06-30",
+   "units": 0.057,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g7",
+   "employee_id": "e_maya",
+   "vest_date": "2025-11-01",
+   "distribution_date": "2025-12-31",
+   "units": 1.435,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g8",
+   "employee_id": "e_maya",
+   "vest_date": "2025-11-01",
+   "distribution_date": "2025-12-31",
+   "units": 0.057,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g9",
+   "employee_id": "e_maya",
+   "vest_date": "2026-05-01",
+   "distribution_date": "2026-06-30",
+   "units": 0.0412,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g10",
+   "employee_id": "e_maya",
+   "vest_date": "2026-11-01",
+   "distribution_date": "2026-12-31",
+   "units": 1.885,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g11",
+   "employee_id": "e_maya",
+   "vest_date": "2026-11-01",
+   "distribution_date": "2026-12-31",
+   "units": 0.0675,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g12",
+   "employee_id": "e_maya",
+   "vest_date": "2027-05-01",
+   "distribution_date": "2027-06-30",
+   "units": 4.75,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_maya_g13",
+   "employee_id": "e_maya",
+   "vest_date": "2027-05-01",
+   "distribution_date": "2027-06-30",
+   "units": 0.054,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g1",
+   "employee_id": "e_theo",
+   "vest_date": "2022-06-01",
+   "distribution_date": "2022-09-30",
+   "units": 2.181,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g1",
+   "employee_id": "e_theo",
+   "vest_date": "2023-06-01",
+   "distribution_date": "2023-09-30",
+   "units": 2.908,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g1",
+   "employee_id": "e_theo",
+   "vest_date": "2024-06-01",
+   "distribution_date": "2024-09-30",
+   "units": 1.454,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g1",
+   "employee_id": "e_theo",
+   "vest_date": "2025-06-01",
+   "distribution_date": "2025-09-30",
+   "units": 0.727,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g2",
+   "employee_id": "e_theo",
+   "vest_date": "2023-05-01",
+   "distribution_date": "2023-06-30",
+   "units": 0.078,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g3",
+   "employee_id": "e_theo",
+   "vest_date": "2023-11-01",
+   "distribution_date": "2023-12-31",
+   "units": 1.04,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g4",
+   "employee_id": "e_theo",
+   "vest_date": "2023-11-01",
+   "distribution_date": "2023-12-31",
+   "units": 0.078,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g5",
+   "employee_id": "e_theo",
+   "vest_date": "2024-05-01",
+   "distribution_date": "2024-06-30",
+   "units": 0.156,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g6",
+   "employee_id": "e_theo",
+   "vest_date": "2024-11-01",
+   "distribution_date": "2024-12-31",
+   "units": 2.618,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g7",
+   "employee_id": "e_theo",
+   "vest_date": "2024-11-01",
+   "distribution_date": "2024-12-31",
+   "units": 0.156,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g8",
+   "employee_id": "e_theo",
+   "vest_date": "2025-05-01",
+   "distribution_date": "2025-06-30",
+   "units": 0.096,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g9",
+   "employee_id": "e_theo",
+   "vest_date": "2025-11-01",
+   "distribution_date": "2025-12-31",
+   "units": 3.693,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g10",
+   "employee_id": "e_theo",
+   "vest_date": "2025-11-01",
+   "distribution_date": "2025-12-31",
+   "units": 0.12,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g11",
+   "employee_id": "e_theo",
+   "vest_date": "2026-05-01",
+   "distribution_date": "2026-06-30",
+   "units": 0.0675,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g12",
+   "employee_id": "e_theo",
+   "vest_date": "2026-11-01",
+   "distribution_date": "2026-12-31",
+   "units": 4.708,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g13",
+   "employee_id": "e_theo",
+   "vest_date": "2026-11-01",
+   "distribution_date": "2026-12-31",
+   "units": 0.0675,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g14",
+   "employee_id": "e_theo",
+   "vest_date": "2027-05-01",
+   "distribution_date": "2027-06-30",
+   "units": 0.0937,
+   "is_sample": true
+  },
+  {
+   "grant_id": "e_theo_g15",
+   "employee_id": "e_theo",
+   "vest_date": "2027-11-01",
+   "distribution_date": "2027-12-31",
+   "units": 9.79,
+   "is_sample": true
+  }
+ ],
+ "ratings": [
+  {
+   "employee_id": "e_maya",
+   "cycle_date": "2023-05-01",
+   "rating": "ME",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_maya",
+   "cycle_date": "2023-11-01",
+   "rating": "ME",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_maya",
+   "cycle_date": "2024-05-01",
+   "rating": "ME",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_maya",
+   "cycle_date": "2024-11-01",
+   "rating": "ME",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_maya",
+   "cycle_date": "2025-05-01",
+   "rating": "ME",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_maya",
+   "cycle_date": "2025-11-01",
+   "rating": "EE",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_maya",
+   "cycle_date": "2026-05-01",
+   "rating": "EE",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_maya",
+   "cycle_date": "2026-11-01",
+   "rating": "ME",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "cycle_date": "2022-05-01",
+   "rating": "DNME",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "cycle_date": "2022-11-01",
+   "rating": "MME",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "cycle_date": "2023-05-01",
+   "rating": "MME",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "cycle_date": "2023-11-01",
+   "rating": "ME",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "cycle_date": "2024-05-01",
+   "rating": "ME",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "cycle_date": "2024-11-01",
+   "rating": "ME",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "cycle_date": "2025-05-01",
+   "rating": "EE",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "cycle_date": "2025-11-01",
+   "rating": "EE",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "cycle_date": "2026-05-01",
+   "rating": "EE",
+   "is_sample": true
+  },
+  {
+   "employee_id": "e_theo",
+   "cycle_date": "2026-11-01",
+   "rating": "EE",
+   "is_sample": true
+  }
+ ],
+ "distributions": [
+  {
+   "distribution_id": "e_maya_d20231231",
+   "employee_id": "e_maya",
+   "distribution_date": "2023-12-31",
+   "units": 1.029,
+   "tranche_count": 2,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_maya_d20240630",
+   "employee_id": "e_maya",
+   "distribution_date": "2024-06-30",
+   "units": 0.093,
+   "tranche_count": 1,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_maya_d20241231",
+   "employee_id": "e_maya",
+   "distribution_date": "2024-12-31",
+   "units": 1.961,
+   "tranche_count": 3,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_maya_d20250630",
+   "employee_id": "e_maya",
+   "distribution_date": "2025-06-30",
+   "units": 0.057,
+   "tranche_count": 1,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_maya_d20251231",
+   "employee_id": "e_maya",
+   "distribution_date": "2025-12-31",
+   "units": 2.116,
+   "tranche_count": 3,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_maya_d20260630",
+   "employee_id": "e_maya",
+   "distribution_date": "2026-06-30",
+   "units": 0.0412,
+   "tranche_count": 1,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_maya_d20261231",
+   "employee_id": "e_maya",
+   "distribution_date": "2026-12-31",
+   "units": 2.2645,
+   "tranche_count": 3,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_maya_d20270630",
+   "employee_id": "e_maya",
+   "distribution_date": "2027-06-30",
+   "units": 4.804,
+   "tranche_count": 2,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20220930",
+   "employee_id": "e_theo",
+   "distribution_date": "2022-09-30",
+   "units": 2.181,
+   "tranche_count": 1,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20230630",
+   "employee_id": "e_theo",
+   "distribution_date": "2023-06-30",
+   "units": 0.078,
+   "tranche_count": 1,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20230930",
+   "employee_id": "e_theo",
+   "distribution_date": "2023-09-30",
+   "units": 2.908,
+   "tranche_count": 1,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20231231",
+   "employee_id": "e_theo",
+   "distribution_date": "2023-12-31",
+   "units": 1.118,
+   "tranche_count": 2,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20240630",
+   "employee_id": "e_theo",
+   "distribution_date": "2024-06-30",
+   "units": 0.156,
+   "tranche_count": 1,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20240930",
+   "employee_id": "e_theo",
+   "distribution_date": "2024-09-30",
+   "units": 1.454,
+   "tranche_count": 1,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20241231",
+   "employee_id": "e_theo",
+   "distribution_date": "2024-12-31",
+   "units": 2.774,
+   "tranche_count": 2,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20250630",
+   "employee_id": "e_theo",
+   "distribution_date": "2025-06-30",
+   "units": 0.096,
+   "tranche_count": 1,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20250930",
+   "employee_id": "e_theo",
+   "distribution_date": "2025-09-30",
+   "units": 0.727,
+   "tranche_count": 1,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20251231",
+   "employee_id": "e_theo",
+   "distribution_date": "2025-12-31",
+   "units": 3.813,
+   "tranche_count": 2,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20260630",
+   "employee_id": "e_theo",
+   "distribution_date": "2026-06-30",
+   "units": 0.0675,
+   "tranche_count": 1,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20261231",
+   "employee_id": "e_theo",
+   "distribution_date": "2026-12-31",
+   "units": 4.7755,
+   "tranche_count": 2,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20270630",
+   "employee_id": "e_theo",
+   "distribution_date": "2027-06-30",
+   "units": 0.0937,
+   "tranche_count": 1,
+   "is_sample": true
+  },
+  {
+   "distribution_id": "e_theo_d20271231",
+   "employee_id": "e_theo",
+   "distribution_date": "2027-12-31",
+   "units": 9.79,
+   "tranche_count": 1,
+   "is_sample": true
+  }
+ ],
+ "guidelines": [
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L1",
+   "grant_type": "new_hire",
+   "units": 0.52,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L1",
+   "grant_type": "refresh",
+   "units": 0.1,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L1",
+   "grant_type": "promotion",
+   "units": 0,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L1",
+   "grant_type": "bonus",
+   "units": 0.015,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L2",
+   "grant_type": "new_hire",
+   "units": 1.04,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L2",
+   "grant_type": "refresh",
+   "units": 0.21,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L2",
+   "grant_type": "promotion",
+   "units": 0.42,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L2",
+   "grant_type": "bonus",
+   "units": 0.03,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L3",
+   "grant_type": "new_hire",
+   "units": 2.08,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L3",
+   "grant_type": "refresh",
+   "units": 0.42,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L3",
+   "grant_type": "promotion",
+   "units": 0.84,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L3",
+   "grant_type": "bonus",
+   "units": 0.063,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L4",
+   "grant_type": "new_hire",
+   "units": 3.12,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L4",
+   "grant_type": "refresh",
+   "units": 0.62,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L4",
+   "grant_type": "promotion",
+   "units": 1.24,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L4",
+   "grant_type": "bonus",
+   "units": 0.093,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L5",
+   "grant_type": "new_hire",
+   "units": 5.19,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L5",
+   "grant_type": "refresh",
+   "units": 1.04,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L5",
+   "grant_type": "promotion",
+   "units": 2.08,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L5",
+   "grant_type": "bonus",
+   "units": 0.156,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L6",
+   "grant_type": "new_hire",
+   "units": 7.27,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L6",
+   "grant_type": "refresh",
+   "units": 1.45,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L6",
+   "grant_type": "promotion",
+   "units": 2.9,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L6",
+   "grant_type": "bonus",
+   "units": 0.219,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L7",
+   "grant_type": "new_hire",
+   "units": 9.35,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L7",
+   "grant_type": "refresh",
+   "units": 1.87,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L7",
+   "grant_type": "promotion",
+   "units": 3.74,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L7",
+   "grant_type": "bonus",
+   "units": 0.279,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L8",
+   "grant_type": "new_hire",
+   "units": 11.69,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L8",
+   "grant_type": "refresh",
+   "units": 2.34,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L8",
+   "grant_type": "promotion",
+   "units": 4.68,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2021-05-01",
+   "reference_price_usd": 38507.8227,
+   "reference_from": "2020-11-01",
+   "reference_to": "2021-04-30",
+   "level": "L8",
+   "grant_type": "bonus",
+   "units": 0.351,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L1",
+   "grant_type": "new_hire",
+   "units": 0.32,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L1",
+   "grant_type": "refresh",
+   "units": 0.065,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L1",
+   "grant_type": "promotion",
+   "units": 0,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L1",
+   "grant_type": "bonus",
+   "units": 0.009,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L2",
+   "grant_type": "new_hire",
+   "units": 0.63,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L2",
+   "grant_type": "refresh",
+   "units": 0.13,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L2",
+   "grant_type": "promotion",
+   "units": 0.26,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L2",
+   "grant_type": "bonus",
+   "units": 0.0195,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L3",
+   "grant_type": "new_hire",
+   "units": 1.26,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L3",
+   "grant_type": "refresh",
+   "units": 0.25,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L3",
+   "grant_type": "promotion",
+   "units": 0.5,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L3",
+   "grant_type": "bonus",
+   "units": 0.039,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L4",
+   "grant_type": "new_hire",
+   "units": 1.9,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L4",
+   "grant_type": "refresh",
+   "units": 0.38,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L4",
+   "grant_type": "promotion",
+   "units": 0.76,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L4",
+   "grant_type": "bonus",
+   "units": 0.057,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L5",
+   "grant_type": "new_hire",
+   "units": 3.16,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L5",
+   "grant_type": "refresh",
+   "units": 0.63,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L5",
+   "grant_type": "promotion",
+   "units": 1.26,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L5",
+   "grant_type": "bonus",
+   "units": 0.096,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L6",
+   "grant_type": "new_hire",
+   "units": 4.42,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L6",
+   "grant_type": "refresh",
+   "units": 0.88,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L6",
+   "grant_type": "promotion",
+   "units": 1.76,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L6",
+   "grant_type": "bonus",
+   "units": 0.132,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L7",
+   "grant_type": "new_hire",
+   "units": 5.69,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L7",
+   "grant_type": "refresh",
+   "units": 1.14,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L7",
+   "grant_type": "promotion",
+   "units": 2.28,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L7",
+   "grant_type": "bonus",
+   "units": 0.171,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L8",
+   "grant_type": "new_hire",
+   "units": 7.11,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L8",
+   "grant_type": "refresh",
+   "units": 1.42,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L8",
+   "grant_type": "promotion",
+   "units": 2.84,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2024-11-01",
+   "reference_price_usd": 63303.4429,
+   "reference_from": "2024-05-01",
+   "reference_to": "2024-10-31",
+   "level": "L8",
+   "grant_type": "bonus",
+   "units": 0.213,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L1",
+   "grant_type": "new_hire",
+   "units": 0.18,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L1",
+   "grant_type": "refresh",
+   "units": 0.035,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L1",
+   "grant_type": "promotion",
+   "units": 0,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L1",
+   "grant_type": "bonus",
+   "units": 0.006,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L2",
+   "grant_type": "new_hire",
+   "units": 0.36,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L2",
+   "grant_type": "refresh",
+   "units": 0.07,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L2",
+   "grant_type": "promotion",
+   "units": 0.14,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L2",
+   "grant_type": "bonus",
+   "units": 0.0105,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L3",
+   "grant_type": "new_hire",
+   "units": 0.72,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L3",
+   "grant_type": "refresh",
+   "units": 0.14,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L3",
+   "grant_type": "promotion",
+   "units": 0.28,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L3",
+   "grant_type": "bonus",
+   "units": 0.021,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L4",
+   "grant_type": "new_hire",
+   "units": 1.08,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L4",
+   "grant_type": "refresh",
+   "units": 0.22,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L4",
+   "grant_type": "promotion",
+   "units": 0.44,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L4",
+   "grant_type": "bonus",
+   "units": 0.033,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L5",
+   "grant_type": "new_hire",
+   "units": 1.8,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L5",
+   "grant_type": "refresh",
+   "units": 0.36,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L5",
+   "grant_type": "promotion",
+   "units": 0.72,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L5",
+   "grant_type": "bonus",
+   "units": 0.054,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L6",
+   "grant_type": "new_hire",
+   "units": 2.52,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L6",
+   "grant_type": "refresh",
+   "units": 0.5,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L6",
+   "grant_type": "promotion",
+   "units": 1,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L6",
+   "grant_type": "bonus",
+   "units": 0.075,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L7",
+   "grant_type": "new_hire",
+   "units": 3.24,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L7",
+   "grant_type": "refresh",
+   "units": 0.65,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L7",
+   "grant_type": "promotion",
+   "units": 1.3,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L7",
+   "grant_type": "bonus",
+   "units": 0.096,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L8",
+   "grant_type": "new_hire",
+   "units": 4.05,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L8",
+   "grant_type": "refresh",
+   "units": 0.81,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L8",
+   "grant_type": "promotion",
+   "units": 1.62,
+   "is_sample": true
+  },
+  {
+   "effective_date": "2025-11-01",
+   "reference_price_usd": 111174.9169,
+   "reference_from": "2025-05-01",
+   "reference_to": "2025-10-31",
+   "level": "L8",
+   "grant_type": "bonus",
+   "units": 0.12,
+   "is_sample": true
+  }
+ ]
+}

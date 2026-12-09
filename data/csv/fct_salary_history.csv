@@ -1,0 +1,13 @@
+employee_id,effective_date,event,job_title,level,annual_salary,is_sample
+e_maya,2022-10-01,hire,Senior Engineer,L4,156000,true
+e_maya,2023-11-01,merit,Senior Engineer,L4,164000,true
+e_maya,2024-11-01,merit,Senior Engineer,L4,172000,true
+e_maya,2025-11-01,merit,Senior Engineer,L4,180000,true
+e_maya,2026-05-01,promotion,Staff Engineer,L5,200000,true
+e_theo,2021-06-01,hire,Engineering Manager,L6,205000,true
+e_theo,2022-05-01,downlevel,Engineering Team Lead,L5,171000,true
+e_theo,2023-05-01,merit,Engineering Team Lead,L5,177000,true
+e_theo,2024-05-01,merit,Engineering Team Lead,L5,183000,true
+e_theo,2025-05-01,merit,Engineering Team Lead,L5,190000,true
+e_theo,2026-05-01,merit,Engineering Team Lead,L5,196000,true
+e_theo,2026-11-01,promotion,Engineering Manager,L6,230000,true

@@ -1,0 +1,5 @@
+rate_date,base,currency,rate,source,is_sample
+2025-12-31,USD,USD,1,ECB reference rates via Frankfurter,false
+2025-12-31,USD,EUR,0.85106,ECB reference rates via Frankfurter,false
+2025-12-31,USD,GBP,0.74264,ECB reference rates via Frankfurter,false
+2025-12-31,USD,CAD,1.3692,ECB reference rates via Frankfurter,false

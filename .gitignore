@@ -1,0 +1,22 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# env files
+.env*
+
+# key files
+keys/
+*.pem
+*-key.json
+*.key.json
+*_key.json
+service-account*.json
+
+# bundled sample data must stay tracked
+!data/snapshot.json
+
+# local scratch
+.vercel
