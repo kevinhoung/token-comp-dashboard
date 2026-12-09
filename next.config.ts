@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Served at https://kevinhoung.com/tokendash. Keep equal to BASE_PATH in lib/base-path.ts (checked by a test).
+  basePath: "/tokendash",
   poweredByHeader: false,
   async headers() {
     return [

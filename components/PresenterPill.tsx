@@ -2,6 +2,7 @@
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { TOUR, tourHref } from "@/lib/tour";
+import { withBase } from "@/lib/base-path";
 
 export function PresenterPill() {
   const sp = useSearchParams(), router = useRouter(), path = usePathname();
@@ -31,11 +32,11 @@ export function PresenterPill() {
   if (!n || !TOUR[n - 1]) return null;
   return (
     <div className="pill-island" role="navigation" aria-label="Presenter Steps">
-      <a className="pi-btn" href={n > 1 ? tourHref(n - 1) : undefined} aria-disabled={n <= 1} aria-label="Previous Step">←</a>
+      <a className="pi-btn" href={n > 1 ? withBase(tourHref(n - 1)) : undefined} aria-disabled={n <= 1} aria-label="Previous Step">←</a>
       <span className="pi-step">Step {n} of {TOUR.length}</span>
       <span className="pi-title">{TOUR[n - 1].title}</span>
       <span className="pi-bar" aria-hidden><i style={{ width: `${((fill ?? n) / TOUR.length) * 100}%` }} /></span>
-      <a className="pi-btn" href={n < TOUR.length ? tourHref(n + 1) : undefined} aria-disabled={n >= TOUR.length} aria-label="Next Step">→</a>
+      <a className="pi-btn" href={n < TOUR.length ? withBase(tourHref(n + 1)) : undefined} aria-disabled={n >= TOUR.length} aria-label="Next Step">→</a>
     </div>
   );
 }

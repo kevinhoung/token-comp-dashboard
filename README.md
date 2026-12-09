@@ -22,6 +22,8 @@ Grant amounts are fractional BTC, rounded to 0.0001 BTC (see `lib/model/config.t
 
 Requires Node.js 24.
 
+The app is served under /tokendash, so locally open http://localhost:3000/tokendash.
+
 ```bash
 npm install
 npm run dev      # http://localhost:3000
