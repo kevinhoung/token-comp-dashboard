@@ -1,6 +1,6 @@
 # Token Compensation Dashboard
 
-A token compensation dashboard any crypto company can use to show employees their salary and token grants year over year.
+A token compensation dashboard any web3 organization can use to display employee or team member salary and token grants year over year.
 
 ## What it does
 
